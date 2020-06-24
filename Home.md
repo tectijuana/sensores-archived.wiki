@@ -6,5 +6,5 @@ Welcome to the sensores wiki
 
 # ¿Cual Sensor elegir?
 
-[![Básicos para el protoboard ](https://img.youtube.com/vi/DlG6LY84MUU/0.jpg)](https://www.youtube.com/watch?v= DlG6LY84MUU)
+[![Básicos para el protoboard](https://img.youtube.com/vi/DlG6LY84MUU/0.jpg)](https://www.youtube.com/watch?v= DlG6LY84MUU)
 
